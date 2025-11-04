@@ -1,0 +1,14 @@
+emoji==2.15.0
+google_play_scraper==1.2.7
+keras==3.12.0
+matplotlib==3.10.7
+nltk==3.9.2
+numpy==2.3.4
+pandas==2.3.3
+Sastrawi==1.0.1
+scikit_learn==1.7.2
+seaborn==0.13.2
+tensorflow==2.20.0
+transformers==4.57.1
+wordcloud==1.9.4
+xgboost==3.1.1
